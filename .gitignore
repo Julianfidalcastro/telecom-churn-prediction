@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Project Specific Exclusions (Large or Local-specific files)
+telecom_1M_dataset.csv
+best_churn_model/
+jre17/
+winutils/
+*.log
+
+# Streamlit/IDE config
+.streamlit/
+.vscode/
+.idea/
